@@ -1,0 +1,48 @@
+{
+  "upload_type": "software",
+  "title": "PA-Urban: analysis code for 'Protected areas slow settlement expansion worldwide'",
+  "description": "<p>R code for a global quasi-experimental evaluation of how the designation of terrestrial protected areas between 2001 and 2015 changed settlement growth inside them. Each protected area is compared with a synthetic control built from up to 100 equal-area comparison areas on unprotected land in the same country and biome. The repository contains the data pipeline, the ridge-augmented synthetic-control fits, the analyses by country, protected-area type, biodiversity hotspot, surrounding development pressure and national political and economic context, and the estimates behind every figure and table.</p><p>The derived datasets are archived separately. Input datasets are not redistributed; the repository lists their versions and sources.</p>",
+  "creators": [
+    {
+      "name": "Vincent, Claire",
+      "affiliation": "Sapienza University of Rome",
+      "orcid": "0000-0002-8171-1642"
+    },
+    {
+      "name": "Rondinini, Carlo",
+      "affiliation": "Sapienza University of Rome",
+      "orcid": "0000-0002-6617-018X"
+    },
+    {
+      "name": "Cisneros, Elías",
+      "affiliation": "The University of Texas at Dallas"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "protected areas",
+    "urbanization",
+    "settlement expansion",
+    "synthetic control",
+    "World Settlement Footprint",
+    "World Database on Protected Areas",
+    "conservation effectiveness"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23108161",
+      "relation": "requires",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25032595",
+      "relation": "compiles",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

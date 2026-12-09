@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settlement-growth national-moderator relative effects</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1f2933;margin:32px;line-height:1.35}
+h1{font-size:22px;margin:0 0 6px}.subtitle{margin:0 0 18px;color:#52606d}
+.table-wrap{max-width:1180px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 10px;vertical-align:middle;white-space:nowrap}
+thead th{border-top:2px solid #1f2933;border-bottom:2px solid #1f2933}
+th.num,td.num{text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td.moderator{text-align:left}
+tbody tr:nth-child(even){background:#f5f7fa}
+.se,.note{color:#616e7c;font-size:11px}
+tbody tr:last-child td{border-bottom:2px solid #1f2933}
+.legend{font-size:12px;color:#52606d;margin-top:8px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
+</style>
+</head>
+<body>
+<h1>Settlement-growth national-moderator relative effects</h1>
+<p class="subtitle">Summed post-designation gap as a share of the summed counterfactual, Low and High; joint country block bootstrap</p>
+<div class="table-wrap">
+<table>
+<thead><tr>
+<th>Moderator</th>
+<th class="num">Country median</th>
+<th class="num">Low effect (%)</th>
+<th class="num">High effect (%)</th>
+<th class="num">High &minus; Low (pp)</th>
+<th class="num">Low / High support</th>
+</tr></thead>
+<tbody>
+<tr><td class="moderator"><code>GDP2000</code></td><td class="num">18,690,018,484.000</td><td class="num coefficient">-16.6<br><span class="se">(16.2), p=0.304</span></td><td class="num coefficient">-10.7<br><span class="se">(2.7), p=&lt;0.001</span></td><td class="num coefficient">5.9<br><span class="se">(16.3), p=0.718</span></td><td class="num support">61 / 61<br><span class="se">708 / 8,626 PAs</span></td></tr>
+<tr><td class="moderator"><code>GDP_growth2000</code></td><td class="num">4.139</td><td class="num coefficient">-15.8<br><span class="se">(6.5), p=0.016</span></td><td class="num coefficient">-8.7<br><span class="se">(6.3), p=0.163</span></td><td class="num coefficient">7.0<br><span class="se">(9.2), p=0.445</span></td><td class="num support">61 / 61<br><span class="se">5,903 / 3,431 PAs</span></td></tr>
+<tr><td class="moderator"><code>Political_stab2000</code></td><td class="num">0.000</td><td class="num coefficient">0.7<br><span class="se">(5.1), p=0.886</span></td><td class="num coefficient">-15.6<br><span class="se">(5.1), p=0.002</span></td><td class="num coefficient">-16.3<br><span class="se">(7.1), p=0.021</span></td><td class="num support">61 / 60<br><span class="se">1,193 / 8,137 PAs</span></td></tr>
+<tr><td class="moderator"><code>Pop_growth_rate2000</code></td><td class="num">1.376</td><td class="num coefficient">-11.1<br><span class="se">(4.1), p=0.007</span></td><td class="num coefficient">-15.8<br><span class="se">(13.0), p=0.224</span></td><td class="num coefficient">-4.6<br><span class="se">(13.6), p=0.733</span></td><td class="num support">62 / 61<br><span class="se">8,596 / 739 PAs</span></td></tr>
+<tr><td class="moderator"><code>Rule_of_law2000</code></td><td class="num">0.514</td><td class="num coefficient">-8.3<br><span class="se">(14.4), p=0.564</span></td><td class="num coefficient">-13.9<br><span class="se">(2.9), p=&lt;0.001</span></td><td class="num coefficient">-5.6<br><span class="se">(14.7), p=0.702</span></td><td class="num support">62 / 61<br><span class="se">1,053 / 8,285 PAs</span></td></tr>
+<tr><td class="moderator"><code>state_cap2000</code></td><td class="num">0.339</td><td class="num coefficient">-16.1<br><span class="se">(13.1), p=0.217</span></td><td class="num coefficient">-11.0<br><span class="se">(4.1), p=0.007</span></td><td class="num coefficient">5.1<br><span class="se">(13.7), p=0.710</span></td><td class="num support">60 / 59<br><span class="se">716 / 8,596 PAs</span></td></tr>
+<tr><td class="moderator"><code>Employ_agr2000</code></td><td class="num">22.272</td><td class="num coefficient">-12.6<br><span class="se">(3.0), p=&lt;0.001</span></td><td class="num coefficient">-11.4<br><span class="se">(16.2), p=0.482</span></td><td class="num coefficient">1.2<br><span class="se">(16.5), p=0.941</span></td><td class="num support">62 / 61<br><span class="se">8,561 / 774 PAs</span></td></tr>
+<tr><td class="moderator"><code>Liberal2000</code></td><td class="num">0.664</td><td class="num coefficient">9.6<br><span class="se">(9.3), p=0.302</span></td><td class="num coefficient">-17.4<br><span class="se">(4.0), p=&lt;0.001</span></td><td class="num coefficient">-27.0<br><span class="se">(10.3), p=0.008</span></td><td class="num support">62 / 62<br><span class="se">1,093 / 8,246 PAs</span></td></tr>
+<tr><td class="moderator"><code>Exp_env</code></td><td class="num">0.320</td><td class="num coefficient">0.6<br><span class="se">(14.9), p=0.969</span></td><td class="num coefficient">-13.1<br><span class="se">(2.8), p=&lt;0.001</span></td><td class="num coefficient">-13.7<br><span class="se">(15.1), p=0.364</span></td><td class="num support">46 / 44<br><span class="se">907 / 7,155 PAs</span></td></tr>
+<tr><td class="moderator"><code>Total_GEF</code></td><td class="num">70,514,720.000</td><td class="num coefficient">-13.1<br><span class="se">(2.9), p=&lt;0.001</span></td><td class="num coefficient">-10.9<br><span class="se">(11.8), p=0.359</span></td><td class="num coefficient">2.2<br><span class="se">(12.2), p=0.857</span></td><td class="num support">63 / 62<br><span class="se">8,013 / 1,328 PAs</span></td></tr>
+<tr><td class="moderator"><code>GBF_GEF</code></td><td class="num">0.000</td><td class="num coefficient">-18.7<br><span class="se">(4.4), p=&lt;0.001</span></td><td class="num coefficient">2.6<br><span class="se">(8.2), p=0.755</span></td><td class="num coefficient">21.3<br><span class="se">(9.3), p=0.022</span></td><td class="num support">86 / 39<br><span class="se">7,178 / 2,163 PAs</span></td></tr>
+<tr><td class="moderator"><code>Total_GBF_GEF</code><br><span class="note">same split as <code>GBF_GEF</code></span></td><td class="num">0.000</td><td class="num coefficient">-18.7<br><span class="se">(4.4), p=&lt;0.001</span></td><td class="num coefficient">2.6<br><span class="se">(8.2), p=0.755</span></td><td class="num coefficient">21.3<br><span class="se">(9.3), p=0.022</span></td><td class="num support">86 / 39<br><span class="se">7,178 / 2,163 PAs</span></td></tr>
+<tr><td class="moderator"><code>PPP_avg</code></td><td class="num">0.029</td><td class="num coefficient">-9.9<br><span class="se">(4.7), p=0.034</span></td><td class="num coefficient">-17.4<br><span class="se">(10.1), p=0.086</span></td><td class="num coefficient">-7.5<br><span class="se">(11.3), p=0.504</span></td><td class="num support">60 / 60<br><span class="se">8,143 / 1,182 PAs</span></td></tr>
+<tr><td class="moderator"><code>POL_cap</code></td><td class="num">-0.056</td><td class="num coefficient">-16.0<br><span class="se">(13.3), p=0.227</span></td><td class="num coefficient">-11.1<br><span class="se">(4.1), p=0.007</span></td><td class="num coefficient">5.0<br><span class="se">(13.9), p=0.720</span></td><td class="num support">59 / 59<br><span class="se">771 / 8,537 PAs</span></td></tr>
+<tr><td class="moderator"><code>POL_rule</code></td><td class="num">0.067</td><td class="num coefficient">-8.6<br><span class="se">(14.4), p=0.554</span></td><td class="num coefficient">-13.8<br><span class="se">(2.9), p=&lt;0.001</span></td><td class="num coefficient">-5.2<br><span class="se">(14.7), p=0.724</span></td><td class="num support">62 / 61<br><span class="se">1,042 / 8,296 PAs</span></td></tr>
+<tr><td class="moderator"><code>DEV</code></td><td class="num">0.310</td><td class="num coefficient">-11.3<br><span class="se">(16.9), p=0.503</span></td><td class="num coefficient">-12.6<br><span class="se">(2.9), p=&lt;0.001</span></td><td class="num coefficient">-1.4<br><span class="se">(17.1), p=0.937</span></td><td class="num support">59 / 59<br><span class="se">756 / 8,564 PAs</span></td></tr>
+<tr><td class="moderator"><code>PRESS</code></td><td class="num">-0.056</td><td class="num coefficient">-10.5<br><span class="se">(2.8), p=&lt;0.001</span></td><td class="num coefficient">-15.7<br><span class="se">(12.0), p=0.192</span></td><td class="num coefficient">-5.2<br><span class="se">(12.3), p=0.671</span></td><td class="num support">61 / 61<br><span class="se">8,277 / 1,057 PAs</span></td></tr>
+<tr><td class="moderator"><code>polity2</code></td><td class="num">6.000</td><td class="num coefficient">-10.3<br><span class="se">(14.6), p=0.481</span></td><td class="num coefficient">-13.1<br><span class="se">(2.9), p=&lt;0.001</span></td><td class="num coefficient">-2.7<br><span class="se">(14.9), p=0.854</span></td><td class="num support">61 / 59<br><span class="se">887 / 8,437 PAs</span></td></tr>
+<tr><td class="moderator"><code>polity2_regime</code></td><td class="num">regime classes</td><td class="num coefficient">45.8<br><span class="se">(30.4), p=0.132</span></td><td class="num coefficient">-12.2<br><span class="se">(2.9), p=&lt;0.001</span></td><td class="num coefficient">-58.0<br><span class="se">(30.6), p=0.058</span></td><td class="num support">16 / 68<br><span class="se">143 / 8,767 PAs</span></td></tr>
+</tbody>
+</table>
+<p class="legend">Country medians use one finite value per country and assign ties Low. The Polity5 regime row compares democracies (High) with autocracies (Low) and leaves out the countries in between. Effects are each group's summed post-designation gap as a percentage of its summed post-designation augmented-synthetic outcome. Parentheses contain country block-bootstrap standard errors. P-values are nominal and use a normal reference. Fitted SCM weights are treated as fixed.</p>
+</div>
+</body>
+</html>

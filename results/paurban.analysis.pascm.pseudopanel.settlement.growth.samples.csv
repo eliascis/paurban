@@ -1,0 +1,53 @@
+"block","analysis","grouping","n_groups","n_pa","n_countries","n_pa_smallest_group","n_pa_largest_group","n_pa_not_used","note","moderator","n_countries_low","n_countries_high","n_pa_low","n_pa_high","n_countries_missing","displayed","polity","n_countries_smallest_group","split_family","main_sample_n_pa","main_sample_n_countries"
+"Pooled","Pooled estimate","None",1,9341,125,9341,9341,0,"",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Subgroups","Designation cohort","Designation year, 2001--2015",15,9341,125,422,1032,0,"",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Subgroups","Management category","Strict, multi-use, not reported",3,9341,125,2250,4570,0,"",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Subgroups","Size class","Four size classes",4,9341,125,189,4396,0,"",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Subgroups","Ownership","Categories with at least 10 PAs",7,9333,125,14,7590,8,"For-profit organisations (8 PAs)",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Subgroups","Accessibility","Quintiles of travel time to a city",5,9341,125,1849,1888,0,"",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Subgroups","Surrounding population","Quintiles of population within 50 km",5,9341,125,1868,1869,0,"",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Subgroups","Surrounding nighttime lights","Quintiles of lights within 50 km",5,9341,125,1868,1869,0,"PAs without nighttime-lights support in the ring",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Subgroups","Distance to an urban centre","Quintiles of mean distance to the nearest urban centre",5,9341,125,1868,1869,0,"",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Geography","Country map","Countries",125,9341,125,1,2398,0,"124 countries shaded; 1 with a non-positive counterfactual total; 52 with one matching stratum carry no interval",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Geography","Biodiversity hotspots","Hotspots with at least 10 PAs and 2 strata",23,NA,NA,10,1103,NA,"of 36 hotspots: 5 without a main-sample PA, 8 below support; a PA counts in every hotspot it intersects",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Geography","Hotspot ecosystem groups","Five ecosystem groups of hotspots, and PAs outside hotspots",6,9341,125,160,6626,0,"a PA touching hotspots of two groups counts in the group holding more of its cells",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9341,125
+"Country moderators, median split","GDP (aggregate, 2000)","At or below versus above the country median",2,9334,122,708,8626,7,"","GDP2000",61,61,708,8626,3,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","GDP growth (2000)","At or below versus above the country median",2,9334,122,3431,5903,7,"","GDP_growth2000",61,61,5903,3431,3,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Political stability (2000)","At or below versus above the country median",2,9330,121,1193,8137,11,"","Political_stab2000",61,60,1193,8137,4,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Population growth (2000)","At or below versus above the country median",2,9335,123,739,8596,6,"","Pop_growth_rate2000",62,61,8596,739,2,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Rule of law (2000)","At or below versus above the country median",2,9338,123,1053,8285,3,"","Rule_of_law2000",62,61,1053,8285,2,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","State capacity (2000)","At or below versus above the country median",2,9312,119,716,8596,29,"","state_cap2000",60,59,716,8596,6,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Agricultural employment (2000)","At or below versus above the country median",2,9335,123,774,8561,6,"","Employ_agr2000",62,61,8561,774,2,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Liberal institutions (2000)","At or below versus above the country median",2,9339,124,1093,8246,2,"","Liberal2000",62,62,1093,8246,1,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Poverty rate (mean)","At or below versus above the country median",2,9325,120,1182,8143,16,"","PPP_avg",60,60,8143,1182,5,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Capacity/stability index","At or below versus above the country median",2,9308,118,771,8537,33,"","POL_cap",59,59,771,8537,7,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Rule/rights index","At or below versus above the country median",2,9338,123,1042,8296,3,"","POL_rule",62,61,1042,8296,2,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Development index","At or below versus above the country median",2,9320,118,756,8564,21,"","DEV",59,59,756,8564,7,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Growth-pressure index","At or below versus above the country median",2,9334,122,1057,8277,7,"","PRESS",61,61,8277,1057,3,TRUE,FALSE,NA,NA,9341,125
+"Country moderators, median split","Democracy score (2000)","At or below versus above the country median",2,9324,120,887,8437,17,"","polity2",61,59,887,8437,5,TRUE,TRUE,NA,NA,9341,125
+"Country moderators, median split","Democracies vs autocracies (2000)","Autocracies versus democracies",2,8910,84,143,8767,431,"","polity2_regime",16,68,143,8767,41,TRUE,TRUE,NA,NA,9341,125
+"Country moderators, alternative splits","Literature cutoffs: Liberal institutions (2000)","0.5 (V-Dem regime typology)",2,9339,124,693,8646,2,"","Liberal2000",NA,NA,NA,NA,NA,NA,NA,45,"Literature cutoffs",9341,125
+"Country moderators, alternative splits","Literature cutoffs: Political stability (2000)","-1 (fragility threshold)",2,9330,121,462,8868,11,"","Political_stab2000",NA,NA,NA,NA,NA,NA,NA,27,"Literature cutoffs",9341,125
+"Country moderators, alternative splits","Literature cutoffs: Rule of law (2000)","one SD below the country mean (0.237)",2,9338,123,440,8898,3,"","Rule_of_law2000",NA,NA,NA,NA,NA,NA,NA,24,"Literature cutoffs",9341,125
+"Country moderators, alternative splits","Literature cutoffs: State capacity (2000)","one SD below the country mean (-0.4)",2,9312,119,129,9183,29,"","state_cap2000",NA,NA,NA,NA,NA,NA,NA,19,"Literature cutoffs",9341,125
+"Country moderators, alternative splits","Democracy score: Democracy score (2000)","autocracy / anocracy / democracy",3,9324,120,143,8767,17,"","polity2",NA,NA,NA,NA,NA,NA,NA,16,"Democracy score",9341,125
+"Country moderators, alternative splits","Democracy score: Democracy score (2000)","autocracy / anocracy / democracy, without Kazakhstan",3,9292,119,111,8767,49,"","polity2",NA,NA,NA,NA,NA,NA,NA,15,"Democracy score",9341,125
+"Country moderators, alternative splits","Democracy score: Democracy score (2000)","democracy at +6 or above",2,9324,120,557,8767,17,"","polity2",NA,NA,NA,NA,NA,NA,NA,52,"Democracy score",9341,125
+"Country moderators, alternative splits","Democracy score: Democracy score (2000)","median 6, ties low",2,9324,120,887,8437,17,"","polity2",NA,NA,NA,NA,NA,NA,NA,59,"Democracy score",9341,125
+"Country moderators, alternative splits","Quintiles: Liberal institutions (2000)","country quintiles",5,9339,124,225,5316,2,"","Liberal2000",NA,NA,NA,NA,NA,NA,NA,23,"Quintiles",9341,125
+"Country moderators, alternative splits","Quintiles: Political stability (2000)","country quintiles",5,9330,121,433,5537,11,"","Political_stab2000",NA,NA,NA,NA,NA,NA,NA,24,"Quintiles",9341,125
+"Country moderators, alternative splits","Quintiles: Rule of law (2000)","country quintiles",5,9338,123,400,6247,3,"","Rule_of_law2000",NA,NA,NA,NA,NA,NA,NA,24,"Quintiles",9341,125
+"Country moderators, alternative splits","Quintiles: State capacity (2000)","country quintiles",5,9312,119,181,6562,29,"","state_cap2000",NA,NA,NA,NA,NA,NA,NA,23,"Quintiles",9341,125
+"Country moderators, alternative splits","Terciles: Development index","country terciles",3,9320,118,335,7875,21,"","DEV",NA,NA,NA,NA,NA,NA,NA,39,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: Agricultural employment (2000)","country terciles",3,9335,123,505,6988,6,"","Employ_agr2000",NA,NA,NA,NA,NA,NA,NA,41,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: GDP (aggregate, 2000)","country terciles",3,9334,122,371,7710,7,"","GDP2000",NA,NA,NA,NA,NA,NA,NA,40,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: GDP growth (2000)","country terciles",3,9334,122,1646,4100,7,"","GDP_growth2000",NA,NA,NA,NA,NA,NA,NA,40,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: Liberal institutions (2000)","country terciles",3,9339,124,558,7876,2,"","Liberal2000",NA,NA,NA,NA,NA,NA,NA,41,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: Capacity/stability index","country terciles",3,9308,118,501,7625,33,"","POL_cap",NA,NA,NA,NA,NA,NA,NA,39,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: Rule/rights index","country terciles",3,9338,123,694,7943,3,"","POL_rule",NA,NA,NA,NA,NA,NA,NA,41,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: Poverty rate (mean)","country terciles",3,9325,120,355,6029,16,"","PPP_avg",NA,NA,NA,NA,NA,NA,NA,40,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: Growth-pressure index","country terciles",3,9334,122,532,5988,7,"","PRESS",NA,NA,NA,NA,NA,NA,NA,40,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: Political stability (2000)","country terciles",3,9330,121,569,7033,11,"","Political_stab2000",NA,NA,NA,NA,NA,NA,NA,40,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: Population growth (2000)","country terciles",3,9335,123,354,6672,6,"","Pop_growth_rate2000",NA,NA,NA,NA,NA,NA,NA,41,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: Rule of law (2000)","country terciles",3,9338,123,618,7943,3,"","Rule_of_law2000",NA,NA,NA,NA,NA,NA,NA,41,"Terciles",9341,125
+"Country moderators, alternative splits","Terciles: State capacity (2000)","country terciles",3,9312,119,314,7698,29,"","state_cap2000",NA,NA,NA,NA,NA,NA,NA,39,"Terciles",9341,125

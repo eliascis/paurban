@@ -1,0 +1,4 @@
+"scale","slope","slope_se","intercept","r2","n_pa","spearman","model","uncertainty"
+"PA totals, m2 per year",-2.36172165449138,0.865929231187132,-2096.57263625587,0.069680157923203,9341,0.0802707302420666,"post-designation mean gap of a PA on its mean gap in the five years before designation","country-clustered standard error"
+"per km2 of PA, m2 per year",-0.103493132411361,0.199368142272619,-16.2784604732296,0.00100209594966849,9341,0.0483550873179109,"post-designation mean gap of a PA on its mean gap in the five years before designation","country-clustered standard error"
+"in units of the PA's pre-designation SD",0.539683037694448,0.154125234210141,-0.0402352663753478,0.00143054611269033,9341,0.0662116506046899,"post-designation mean gap of a PA on its mean gap in the five years before designation","country-clustered standard error"

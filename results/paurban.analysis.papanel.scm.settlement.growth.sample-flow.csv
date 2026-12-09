@@ -1,0 +1,7 @@
+"step","n_pa","n_countries","area_km2","dropped_pa","share_of_registry_pct"
+"Eligible protected areas designated 2001--2020",28708,139,6065047,NA,100
+"With settlement inside the PA in 2000",13380,132,3555267,15328,46.6072175003483
+"Designated by 2015, the last year of the settlement record",10329,129,2870246,3051,35.9795179044169
+"Synthetic control fitted",10290,129,2868029,39,35.8436672704473
+"Settlement growth varies before designation",9797,128,2753907,493,34.1263759230876
+"Synthetic control fits the pre-designation path (main sample)",9341,125,2244483,456,32.5379685105197

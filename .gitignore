@@ -1,0 +1,39 @@
+# Data: inputs and derived datasets are not tracked (size and licences). Only
+# the directory skeleton, data/README.md and the index of inputs are. The derived datasets are in
+# the Zenodo data record and unpack into data/store/ and results/.
+data/**
+!data/README.md
+!data/INPUTS.csv
+!data/**/
+!data/**/.gitkeep
+
+# generated figures and tables (reproduced by the scripts)
+pub/figures/*
+pub/tables/*
+!pub/**/.gitkeep
+
+# large binary formats
+*.fst
+*.parquet
+*.tif
+*.tiff
+*.gpkg
+*.rds
+*.Rds
+
+# machine-specific roots read by code/paurban.config.R
+paurban.local.env
+
+# R and renv
+renv/library/
+renv/staging/
+renv/local/
+renv/sandbox/
+.Rproj.user/
+.Rhistory
+.RData
+Rplots.pdf
+
+# OS
+.DS_Store
+._*
