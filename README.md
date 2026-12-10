@@ -4,6 +4,7 @@ Analysis code and estimates for
 
 > Vincent, C., Rondinini, C. & Cisneros, E. *Protected areas slow settlement expansion worldwide.* Manuscript under review (2026).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25033817.svg)](https://doi.org/10.5281/zenodo.25033817)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## What the study does
@@ -199,7 +200,9 @@ was used). The analysis scripts do not.
 ## Citation
 
 Please cite the paper and the archived version of this repository; see
-`CITATION.cff`.
+`CITATION.cff`. Zenodo concept DOI (always the latest release):
+`10.5281/zenodo.25033817`. The snapshot submitted with the manuscript is release
+`v1.0.1`; each release has its own version DOI, listed on the Zenodo record.
 
 ## Licence
 

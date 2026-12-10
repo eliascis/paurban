@@ -14,9 +14,14 @@ authors:
   - family-names: Cisneros
     given-names: Elías
     affiliation: "School of Economic, Political and Policy Sciences, The University of Texas at Dallas"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-10
 repository-code: "https://github.com/eliascis/paurban"
+doi: 10.5281/zenodo.25033817
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25033817
+    description: "Zenodo concept DOI (all versions)"
 license: MIT
 keywords:
   - protected areas
